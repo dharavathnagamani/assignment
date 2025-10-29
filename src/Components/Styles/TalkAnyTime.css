@@ -1,0 +1,110 @@
+.my-h4 {
+  text-align: center;
+  color: #153948;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.option {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background: #fff;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  color: #153948;
+  cursor: pointer;
+}
+
+@media (max-width: 1380px) {
+  .my-h4 {
+    font-size: 15px;
+  }
+  .option {
+    font-size: 15px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .my-h4 {
+    font-size: 15px;
+  }
+  .options {
+    gap: 24px;
+  }
+  .option {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .my-h4 {
+    font-size: 15px;
+  }
+  .options {
+    gap: 22px;
+  }
+  .option {
+    font-size: 15px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .my-h4 {
+    font-size: 14px;
+  }
+  .options {
+    gap: 20px;
+  }
+  .option {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .my-h4 {
+    font-size: 14px;
+    text-align: left;
+  }
+  .options {
+    gap: 18px;
+  }
+  .option {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 375.98px) {
+  .my-h4 {
+    font-size: 13px;
+  }
+  .options {
+    gap: 16px;
+  }
+  .option {
+    font-size: 13px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 320.98px) {
+  .my-h4 {
+    font-size: 12px;
+  }
+  .options {
+    gap: 14px;
+  }
+  .option {
+    font-size: 12px;
+    gap: 8px;
+  }
+}
